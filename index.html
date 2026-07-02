@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy - KyU Masomo Portal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/ionicons/5.5.2/css/ionicons.min.css" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: #f5f7fa;
+            color: #1a1a2e;
+            line-height: 1.7;
+        }
+
+        .header {
+            background: #3c1dec;
+            padding: 30px 20px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(60, 29, 236, 0.3);
+        }
+
+        .header h1 {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .header .icon-large {
+            font-size: 32px;
+            color: #ffffff;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        .header p {
+            color: #b1c0a7;
+            font-size: 14px;
+            margin-top: 5px;
+            letter-spacing: 0.5px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px 80px;
+        }
+
+        .card {
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 40px 45px;
+            margin-bottom: 25px;
+            border: 1px solid #e8ecf1;
+            transition: all 0.2s ease;
+        }
+
+        .card:hover {
+            border-color: #3c1dec;
+            box-shadow: 0 4px 20px rgba(60, 29, 236, 0.06);
+        }
+
+        .card h2 {
+            color: #3c1dec;
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .card h2 .icon {
+            font-size: 26px;
+            color: #3c1dec;
+            width: 32px;
+            text-align: center;
+        }
+
+        .card p {
+            color: #33334d;
+            font-size: 16px;
+            margin-bottom: 12px;
+        }
+
+        .card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .card ul li {
+            color: #33334d;
+            font-size: 15px;
+            padding: 8px 0 8px 32px;
+            position: relative;
+            border-bottom: 1px solid #f0f2f5;
+        }
+
+        .card ul li:last-child {
+            border-bottom: none;
+        }
+
+        .card ul li::before {
+            content: "\f3d3";
+            font-family: "Ionicons";
+            position: absolute;
+            left: 6px;
+            color: #3c1dec;
+            font-size: 16px;
+        }
+
+        .card .highlight {
+            background: #f0edff;
+            border-left: 4px solid #3c1dec;
+            padding: 16px 20px;
+            border-radius: 8px;
+            margin: 12px 0;
+            color: #2d1a8c;
+        }
+
+        .card .highlight .icon {
+            color: #3c1dec;
+            font-size: 18px;
+            margin-right: 8px;
+            vertical-align: middle;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px 20px;
+            background: #3c1dec;
+            color: #b1c0a7;
+            font-size: 13px;
+            letter-spacing: 0.5px;
+            margin-top: 40px;
+        }
+
+        .footer a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        .footer .icon {
+            font-size: 18px;
+            vertical-align: middle;
+            color: #ffffff;
+        }
+
+        .last-updated {
+            text-align: center;
+            color: #8e8ea3;
+            font-size: 13px;
+            margin-top: 30px;
+            padding: 15px;
+            background: #f8f9fc;
+            border-radius: 12px;
+        }
+
+        .last-updated .icon {
+            color: #3c1dec;
+            font-size: 16px;
+            vertical-align: middle;
+            margin-right: 5px;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .info-box {
+            background: #f8f9fc;
+            border-radius: 12px;
+            padding: 18px 20px;
+            border: 1px solid #e8ecf1;
+        }
+
+        .info-box .icon {
+            font-size: 20px;
+            color: #3c1dec;
+            margin-right: 8px;
+            vertical-align: middle;
+        }
+
+        .info-box strong {
+            color: #3c1dec;
+        }
+
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 22px;
+            }
+
+            .card {
+                padding: 25px 20px;
+            }
+
+            .card h2 {
+                font-size: 19px;
+            }
+
+            .card p {
+                font-size: 15px;
+            }
+
+            .card ul li {
+                font-size: 14px;
+                padding: 6px 0 6px 28px;
+            }
+
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media print {
+            .header {
+                position: static;
+                box-shadow: none;
+            }
+            .card:hover {
+                border-color: #e8ecf1;
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <h1>
+            <span class="icon-large"><i class="icon ion-ios-document"></i></span>
+            Privacy Policy
+        </h1>
+        <p>KyU Masomo Portal — Your Academic Companion</p>
+    </header>
+
+    <div class="container">
+
+        <div class="last-updated">
+            <span class="icon"><i class="icon ion-ios-time"></i></span>
+            Last Updated: July 2, 2026
+        </div>
+
+        <div class="card">
+            <h2>
+                <span class="icon"><i class="icon ion-ios-hand"></i></span>
+                Welcome
+            </h2>
+            <p>
+                KyU Masomo Portal ("we", "our", "us") respects your privacy. This policy explains how we collect,
+                use, and protect your information when you use our mobile application.
+            </p>
+            <p>
+                By using the KyU Masomo Portal app, you agree to the practices described in this policy.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>
+                <span class="icon"><i class="icon ion-ios-stats"></i></span>
+                What Data We Collect
+            </h2>
+            <p>We collect only the data you provide directly to us:</p>
+            <ul>
+                <li><strong>Academic Level:</strong> Your year of study (1–4) or "not yet joined" status</li>
+                <li><strong>Device Information:</strong> Basic device type and OS version for compatibility</li>
+                <li><strong>Usage Data:</strong> Which portal screens you access to improve our service</li>
+            </ul>
+            <div class="highlight">
+                <span class="icon"><i class="icon ion-ios-information-circle"></i></span>
+                We do <strong>not</strong> collect: passwords, financial data, contacts, photos, or location data.
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>
+                <span class="icon"><i class="icon ion-ios-cog"></i></span>
+                How We Use Your Data
+            </h2>
+            <ul>
+                <li><strong>Academic Personalization:</strong> To show you the correct portals based on your study year</li>
+                <li><strong>App Improvement:</strong> To understand which features are most used and optimize performance</li>
+                <li><strong>Notifications:</strong> To send relevant academic updates (if you opt-in)</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>
+                <span class="icon"><i class="icon ion-ios-cloud-outline"></i></span>
+                Data Storage & Security
+            </h2>
+            <p>
+                All data is stored locally on your device using <strong>AsyncStorage</strong>.
+                No data is transmitted to external servers or third-party services.
+            </p>
+            <div class="grid-2">
+                <div class="info-box">
+                    <span class="icon"><i class="icon ion-ios-lock"></i></span>
+                    <strong>Local Only</strong><br />
+                    Data never leaves your device
+                </div>
+                <div class="info-box">
+                    <span class="icon"><i class="icon ion-ios-shield"></i></span>
+                    <strong>No Tracking</strong><br />
+                    No analytics or tracking cookies
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>
+                <span class="icon"><i class="icon ion-ios-person"></i></span>
+                Your Rights
+            </h2>
+            <p>You have full control over your data:</p>
+            <ul>
+                <li><strong>View:</strong> See your stored academic level in the app settings</li>
+                <li><strong>Update:</strong> Change your academic level at any time</li>
+                <li><strong>Delete:</strong> Uninstall the app to remove all stored data</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>
+                <span class="icon"><i class="icon ion-ios-children"></i></span>
+                Children's Privacy
+            </h2>
+            <p>
+                Our app is designed for university students aged 18 and above.
+                We do not knowingly collect data from individuals under 18 years of age.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>
+                <span class="icon"><i class="icon ion-ios-paper"></i></span>
+                Updates to This Policy
+            </h2>
+            <p>
+                We may update this policy occasionally. Check the "Last Updated" date above.
+                Continued use of the app constitutes acceptance of any changes.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>
+                <span class="icon"><i class="icon ion-ios-mail"></i></span>
+                Contact Us
+            </h2>
+            <p>
+                If you have questions about this privacy policy, reach out to us:
+            </p>
+            <p>
+                <strong>Email:</strong> caxtonetechnologieske"gmail.com<br />
+                <strong>University:</strong> KyUZabe Portal Team
+            </p>
+        </div>
+
+    </div>
+
+    <footer class="footer">
+        <p>
+            <span class="icon"><i class="icon ion-ios-lock"></i></span>
+            &copy; 2026 KyU Masomo Portal &middot;
+            <a href="#">Privacy Policy</a> &middot;
+            <a href="#">Terms of Service</a>
+        </p>
+        <p style="margin-top: 5px; font-size: 12px; color: #8e9e84;">
+            Built with <span class="icon"><i class="icon ion-ios-heart" style="color: #ff6b6b;"></i></span> for KyU students
+        </p>
+    </footer>
+
+</body>
+</html>
